@@ -103,6 +103,7 @@ def search_semantic_scholar(input):
     keyword, key = input
     results, token = semantic_scholar.search(key, keyword)
     logging.info(f"Got {len(results)} results from semantic scholar, and token: {token}")
+    logging.info(f"First result: {results[0]}")
     return f"semantic_scholar {keyword} - {key}"
 
 
